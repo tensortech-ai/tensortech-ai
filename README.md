@@ -1,7 +1,7 @@
-# 🚀 Sneh Jaiswal | Full-Stack Developer & AI Innovator
+# 🚀 Kenji Sato | AI & Software engineer
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=800&lines=Welcome+to+my+Digital+Universe+%F0%9F%8C%8C;MERN+Stack+Architect+%F0%9F%9A%80;AI+%26+Automation+Pioneer+%F0%9F%A4%96;Game+Development+Wizard+%F0%9F%8E%AE;Open+Source+Champion+%E2%9A%A1;Building+the+Future+%F0%9F%8C%9F" alt="Dynamic Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+%F0%9F%8C%8C;MERN+Stack+Architect+%F0%9F%9A%80;AI+%26+Automation+%F0%9F%A4%96;Open+Source+Champion+%E2%9A%A1;Building+Future+%F0%9F%8C%9F" alt="Dynamic Typing Animation" />
 </div>
 
 <div align="center">
@@ -273,7 +273,7 @@ graph TD
 |:----------:|:-----------:|:----------:|:--------:|
 | **JavaScript** | ████████████ 95% | 3+ Years | 25+ |
 | **React/Next.js** | ███████████ 90% | 3+ Years | 20+ |
-| **Node.js** | ██████████ 85% | 3+ Years | 15+ |
+| **Node.js** | ███████████ 90% | 3+ Years | 18+ |
 | **TypeScript** | █████████ 80% | 2+ Years | 12+ |
 | **Python** | ████████ 75% | 2+ Years | 10+ |
 | **MongoDB** | ████████ 75% | 2+ Years | 15+ |
@@ -300,12 +300,7 @@ graph TD
   <br>
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="600">
   
-  <!-- Social Media Follow Buttons -->
-  <br><br>
-  [![Follow on GitHub](https://img.shields.io/github/followers/snehpnp?label=Follow%20%40snehpnp&style=social)](https://github.com/snehpnp)
-  [![LinkedIn](https://img.shields.io/badge/-Connect%20on%20LinkedIn-blue?style=social&logo=linkedin)](https://www.linkedin.com/in/sneh-jaiswal-431165229)
-  [![Twitter Follow](https://img.shields.io/twitter/follow/snehpnp?style=social)](https://twitter.com/snehpnp)
-  
+  <!-- Social Media Follow Buttons -->  
   <br>
   <img src="https://forthebadge.com/images/badges/built-with-love.svg" />
   <img src="https://forthebadge.com/images/badges/powered-by-coffee.svg" />

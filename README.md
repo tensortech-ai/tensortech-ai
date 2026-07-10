@@ -1,11 +1,11 @@
-# 🚀 Kenji Sato | AI & Software engineer
+# AI & Software engineer
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+%F0%9F%8C%8C;MERN+Stack+Architect+%F0%9F%9A%80;AI+%26+Automation+%F0%9F%A4%96;Open+Source+Champion+%E2%9A%A1;Building+Future+%F0%9F%8C%9F" alt="Dynamic Typing Animation" />
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=Welcome%20Developers!&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Let's%20Code%20the%20Future%20Together&descAlignY=51&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=Welcome&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Let's%20Build%20the%20Future%20Together&descAlignY=51&descAlign=50" />
 </div>
 
 ## 🌟 Digital Identity Matrix
@@ -40,7 +40,6 @@ personality:
 ### 🎯 Tech DNA Sequence
 ```javascript
 const snehJaiswal = {
-    location: "🇮🇳 India",
     languages: {
         expert: ["JavaScript", "TypeScript", "Python"],
         learning: ["Rust", "Go", "WebAssembly"]
